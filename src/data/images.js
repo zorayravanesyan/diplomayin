@@ -9,15 +9,15 @@ const IMG = {
   bannerFood:
     'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1200&q=80',
   bannerSleep:
-    'https://images.unsplash.com/photo-1541783245831-57d980fbaa58?w=1200&q=80',
+    'https://plus.unsplash.com/premium_photo-1661397087554-2774b7e7332f?w=1170&q=80',
   bannerYoga:
     'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=1200&q=80',
   aboutSports:
     'https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&q=80',
-  aboutFood:
-    'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&q=80',
-  aboutSleep:
-    'https://plus.unsplash.com/premium_photo-1661397087554-2774b7e7332f?w=1170&q=80',
+  aboutMission:
+    '/images/mission.jpg',
+  aboutSearch:
+    '/images/search.jpg',
   aboutTraining:
     'https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800&q=80',
 };
